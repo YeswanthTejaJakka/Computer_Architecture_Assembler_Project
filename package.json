@@ -1,0 +1,13 @@
+{
+  "name": "new",
+  "version": "1.0.0",
+  "description": "Convert RISC-V assembly code to machine code with a modern web interface.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
